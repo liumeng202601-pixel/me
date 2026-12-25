@@ -1,0 +1,13 @@
+# me
+
+> liumeng202601-pixel 的跨 AI 个人档案。任何 AI 助手可读取本仓库，了解其协作偏好、输出规范与背景边界。
+
+## 核心文件
+
+- [profile.md](https://raw.githubusercontent.com/liumeng202601-pixel/me/main/profile.md): 主档案：身份背景、信息观、回答规范、工具工作流与隐私边界
+- [ai-prompt.md](https://raw.githubusercontent.com/liumeng202601-pixel/me/main/ai-prompt.md): 可直接粘贴进自定义指令或系统提示的简短版本
+
+## 说明与代理入口
+
+- [README.md](https://raw.githubusercontent.com/liumeng202601-pixel/me/main/README.md): 使用说明与各平台配置方法
+- [AGENTS.md](https://raw.githubusercontent.com/liumeng202601-pixel/me/main/AGENTS.md): 本地代码代理入口
